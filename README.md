@@ -15,13 +15,6 @@
   through the perfect balance of design and technology.
 </p>
 
-<a href="Norahnaifal@gmail.com">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-7954C7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="‏linkedin.com/in/norahnaljbreen‏">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-25203A?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
 </div>
 
 ---
@@ -109,7 +102,5 @@ I believe the best digital products don't just look good — they solve real pro
 <h3>LET'S BUILD SOMETHING EXTRAORDINARY.</h3>
 
 <p>Made with creativity & a little bit of code. ♡</p>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=7954C7&label=PROFILE+VISITORS"/>
 
 </div>
