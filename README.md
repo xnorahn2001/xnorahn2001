@@ -1,69 +1,119 @@
 
 <div align="center">
 
-  <img src="./norah.png" width="180" alt="Norah Aljbreen" />
+<img src="./norah.png" width="145" alt="Norah" />
 
-  <h1>Hi, I'm Norah Aljbreen 👋</h1>
+<br/>
 
-  <h3>Product Designer & Full-Stack Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171326,50:493078,100:9B7AE8&height=190&section=header&text=NORAH%20ALJBREEN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=CREATIVE%20MIND%20%E2%80%A2%20TECHNICAL%20SOUL&descSize=13&descAlignY=67&animation=fadeIn" width="100%" />
 
-  <p>
-    Designing meaningful experiences.
-    Building thoughtful digital solutions.
-  </p>
+<h2>Designing ideas. Building experiences.</h2>
 
-  <p>
-    <a href="#">Portfolio</a> •
-    <a href="#">LinkedIn</a> •
-    <a href="#">Email</a>
-  </p>
+<p>
+  <strong>Product Designer</strong> &nbsp; × &nbsp;
+  <strong>Full-Stack Developer</strong>
+</p>
+
+<p>
+  I turn complex ideas into intuitive digital experiences
+  through the perfect balance of design and technology.
+</p>
+
+<a href="YOUR_PORTFOLIO">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-7954C7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN">
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-25203A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
-
----
-
-## About Me
-
-I'm passionate about creating digital products
-that combine intuitive user experiences with
-reliable and scalable technology.
-
-With an interest in both design and development,
-I enjoy transforming complex ideas into simple,
-functional, and user-centered solutions.
-
-## Design & Creative Tools
-
-![Figma](https://img.shields.io/badge/Figma-1E1E1E?style=flat-square&logo=figma&logoColor=white)
-![Sketch](https://img.shields.io/badge/Sketch-1E1E1E?style=flat-square&logo=sketch&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-1E1E1E?style=flat-square&logo=adobexd&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-1E1E1E?style=flat-square&logo=miro&logoColor=white)
-
-## Development
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-1E1E1E?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-1E1E1E?style=flat-square&logo=typescript&logoColor=3178C6)
-![Swift](https://img.shields.io/badge/Swift-1E1E1E?style=flat-square&logo=swift&logoColor=F05138)
-
-**Backend**
-
-![C#](https://img.shields.io/badge/C%23-1E1E1E?style=flat-square&logo=csharp&logoColor=9B72CF)
-![.NET](https://img.shields.io/badge/.NET-1E1E1E?style=flat-square&logo=dotnet&logoColor=512BD4)
-![Python](https://img.shields.io/badge/Python-1E1E1E?style=flat-square&logo=python&logoColor=3776AB)
-
-## Currently Exploring
-
-- iOS Development with Swift
-- Human-Centered Design
-- Scalable Design Systems
 
 ---
 
 <div align="center">
 
-  *Turning ideas into experiences, one project at a time.*
+## ✳ A LITTLE ABOUT ME
+
+**Creativity meets logic. Design meets development.**
 
 </div>
 
+I'm Norah, a multidisciplinary creative with a passion for building meaningful digital products.
+
+I enjoy exploring both sides of the product journey — from understanding users and designing interfaces to writing code and bringing ideas to life.
+
+| ✦ Design | ✦ Development |
+|:---|:---|
+| User Experience | Frontend Engineering |
+| Interface Design | Backend Development |
+| Design Systems | Mobile Development |
+| Prototyping | Problem Solving |
+
+---
+
+## 🎨 THE DESIGN STUDIO
+
+<p>
+<img src="https://img.shields.io/badge/Figma-171326?style=for-the-badge&logo=figma&logoColor=F24E1E"/>
+<img src="https://img.shields.io/badge/Sketch-171326?style=for-the-badge&logo=sketch&logoColor=F7B500"/>
+<img src="https://img.shields.io/badge/Adobe_XD-171326?style=for-the-badge&logo=adobexd&logoColor=FF61F6"/>
+<img src="https://img.shields.io/badge/Miro-171326?style=for-the-badge&logo=miro&logoColor=FFD02F"/>
+</p>
+
+## 💻 THE DEVELOPMENT LAB
+
+**01 / FRONTEND & MOBILE**
+
+<p>
+<img src="https://img.shields.io/badge/React-25203A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-25203A?style=flat-square&logo=typescript&logoColor=3178C6"/>
+<img src="https://img.shields.io/badge/Swift-25203A?style=flat-square&logo=swift&logoColor=F05138"/>
+</p>
+
+**02 / BACKEND**
+
+<p>
+<img src="https://img.shields.io/badge/C%23-25203A?style=flat-square&logo=csharp&logoColor=9B72CF"/>
+<img src="https://img.shields.io/badge/.NET-25203A?style=flat-square&logo=dotnet&logoColor=512BD4"/>
+<img src="https://img.shields.io/badge/Python-25203A?style=flat-square&logo=python&logoColor=3776AB"/>
+</p>
+
+---
+
+<div align="center">
+
+## ✧ CURRENTLY EXPLORING
+
+</div>
+
+| Focus | Direction |
+|:---|:---|
+| 🍎 iOS Development | Exploring Swift |
+| 🧘 Wellness & UX | Human-centered products |
+| 📐 Design Systems | Scalable interfaces |
+| 🚀 Product Thinking | Better digital experiences |
+
+---
+
+## ✦ BEYOND THE PIXELS
+
+I believe the best digital products don't just look good — they solve real problems, feel effortless, and make a difference.
+
+**My philosophy:**
+
+> Good design makes things beautiful.
+> Great design makes things meaningful.
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171326,50:493078,100:9B7AE8&height=110&section=footer" width="100%"/>
+
+<h3>LET'S BUILD SOMETHING EXTRAORDINARY.</h3>
+
+<p>Made with creativity & a little bit of code. ♡</p>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=7954C7&label=PROFILE+VISITORS"/>
+
+</div>
