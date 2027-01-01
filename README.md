@@ -15,10 +15,10 @@
   through the perfect balance of design and technology.
 </p>
 
-<a href="YOUR_PORTFOLIO">
+<a href="Norahnaifal@gmail.com">
   <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-7954C7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN">
+<a href="‏linkedin.com/in/norahnaljbreen‏">
   <img src="https://img.shields.io/badge/LET'S_CONNECT-25203A?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
