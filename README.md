@@ -1,104 +1,69 @@
 
 <div align="center">
 
-  <img src="./norah.png" width="160" alt="Norah Aljbreen" />
+  <img src="./norah.png" width="180" alt="Norah Aljbreen" />
 
-  <h1>Hey, I'm Norah Aljbreen! 👋</h1>
+  <h1>Hi, I'm Norah Aljbreen 👋</h1>
 
-  <h3>🎨 Product Designer &nbsp;|&nbsp; 💻 Full-Stack Developer</h3>
+  <h3>Product Designer & Full-Stack Developer</h3>
 
   <p>
-    <strong>Designing ideas. Building experiences.</strong>
+    Designing meaningful experiences.
+    Building thoughtful digital solutions.
   </p>
 
   <p>
-    I bridge the gap between creative design and technical development,
-    transforming ideas into meaningful, intuitive, and scalable digital products.
+    <a href="#">Portfolio</a> •
+    <a href="#">LinkedIn</a> •
+    <a href="#">Email</a>
   </p>
-
-  <br/>
-
-  <a href="YOUR_PORTFOLIO_LINK">
-    <img src="https://img.shields.io/badge/Portfolio-7954C7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-171326?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-A98BFA?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
 
 </div>
 
 ---
 
-## ✦ About Me
+## About Me
 
-I'm Norah, a creative problem solver passionate about the intersection of design and technology.
+I'm passionate about creating digital products
+that combine intuitive user experiences with
+reliable and scalable technology.
 
-My approach combines user-centered design principles with software engineering to create digital experiences that are both beautiful and functional.
+With an interest in both design and development,
+I enjoy transforming complex ideas into simple,
+functional, and user-centered solutions.
 
-- 🎨 Passionate about **UI/UX & Product Design**.
-- 💻 Interested in **Full-Stack & Mobile Development**.
-- 🧩 Focused on building intuitive and accessible experiences.
-- 🚀 Always learning, experimenting, and creating.
+## Design & Creative Tools
 
----
+![Figma](https://img.shields.io/badge/Figma-1E1E1E?style=flat-square&logo=figma&logoColor=white)
+![Sketch](https://img.shields.io/badge/Sketch-1E1E1E?style=flat-square&logo=sketch&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-1E1E1E?style=flat-square&logo=adobexd&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-1E1E1E?style=flat-square&logo=miro&logoColor=white)
 
-## ✦ My Creative & Technical Stack
+## Development
 
-### 🎨 Design & Product
+**Frontend & Mobile**
 
-<p>
-  <img src="https://img.shields.io/badge/Figma-171326?style=flat-square&logo=figma&logoColor=F24E1E"/>
-  <img src="https://img.shields.io/badge/Adobe_XD-171326?style=flat-square&logo=adobexd&logoColor=FF61F6"/>
-  <img src="https://img.shields.io/badge/Sketch-171326?style=flat-square&logo=sketch&logoColor=F7B500"/>
-  <img src="https://img.shields.io/badge/Miro-171326?style=flat-square&logo=miro&logoColor=FFD02F"/>
-</p>
+![React](https://img.shields.io/badge/React-1E1E1E?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E1E1E?style=flat-square&logo=typescript&logoColor=3178C6)
+![Swift](https://img.shields.io/badge/Swift-1E1E1E?style=flat-square&logo=swift&logoColor=F05138)
 
-### 💻 Frontend & Mobile Development
+**Backend**
 
-<p>
-  <img src="https://img.shields.io/badge/React-171326?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-171326?style=flat-square&logo=typescript&logoColor=3178C6"/>
-  <img src="https://img.shields.io/badge/Swift-171326?style=flat-square&logo=swift&logoColor=F05138"/>
-</p>
+![C#](https://img.shields.io/badge/C%23-1E1E1E?style=flat-square&logo=csharp&logoColor=9B72CF)
+![.NET](https://img.shields.io/badge/.NET-1E1E1E?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Python](https://img.shields.io/badge/Python-1E1E1E?style=flat-square&logo=python&logoColor=3776AB)
 
-### ⚙️ Backend Development
+## Currently Exploring
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-171326?style=flat-square&logo=csharp&logoColor=9B72CF"/>
-  <img src="https://img.shields.io/badge/.NET-171326?style=flat-square&logo=dotnet&logoColor=512BD4"/>
-  <img src="https://img.shields.io/badge/Python-171326?style=flat-square&logo=python&logoColor=3776AB"/>
-</p>
-
----
-
-## ✦ What I'm Exploring
-
-- 🍎 iOS Development with Swift.
-- 🧘 Wellness-focused Product Design.
-- 📐 Scalable Design Systems.
-- ✨ Creating seamless user experiences.
-
----
-
-## ✦ Beyond the Code
-
-I believe great products are built where creativity meets logic.
-
-Whether I'm designing an interface or developing its functionality, my goal is always the same:
-
-**Make technology feel simple, useful, and human.**
+- iOS Development with Swift
+- Human-Centered Design
+- Scalable Design Systems
 
 ---
 
 <div align="center">
 
-  ### Let's create something meaningful. ✨
-
-  *Design with purpose. Develop with passion.*
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=7954C7&style=flat-square&label=PROFILE+VIEWS)
+  *Turning ideas into experiences, one project at a time.*
 
 </div>
+
