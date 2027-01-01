@@ -1,10 +1,6 @@
 
 <div align="center">
 
-<img src="./norah.png" width="145" alt="Norah" />
-
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171326,50:493078,100:9B7AE8&height=190&section=header&text=NORAH%20ALJBREEN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=CREATIVE%20MIND%20%E2%80%A2%20TECHNICAL%20SOUL&descSize=13&descAlignY=67&animation=fadeIn" width="100%" />
 
 <h2>Designing ideas. Building experiences.</h2>
