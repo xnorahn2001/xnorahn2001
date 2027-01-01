@@ -95,11 +95,16 @@ I believe the best digital products don't just look good — they solve real pro
 
 ---
 
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171326,50:493078,100:9B7AE8&height=110&section=footer" width="100%"/>
 
 <h3>LET'S BUILD SOMETHING EXTRAORDINARY.</h3>
+
+<a href="https://www.linkedin.com/in/norahnaljbreen/" target="_blank">
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-7954C7?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 <p>Made with creativity & a little bit of code. ♡</p>
 
